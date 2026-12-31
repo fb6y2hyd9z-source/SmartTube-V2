@@ -31,8 +31,10 @@ if (keystorePropertiesFile.exists()) {
 }
 
 // The first letter of the flavor name must be in uppercase
-if (new File("${projectDir}/google-services.json").exists() && (getGradle().getStartParameter().getTaskRequests().toString().contains("Stbeta") ||
-        getGradle().getStartParameter().getTaskRequests().toString().contains("Ststable"))) {
+// SmartTube V2 uses a different applicationId and the upstream Firebase config does not contain that client.
+// Keep Firebase/Crashlytics enabled for the stable flavor, but skip it for the V2 beta flavor.
+if (new File("${projectDir}/google-services.json").exists() &&
+        getGradle().getStartParameter().getTaskRequests().toString().contains("Ststable")) {
     // Google Services Gradle plugin (transforms google-services.json file)
     apply plugin: 'com.google.gms.google-services'
 
