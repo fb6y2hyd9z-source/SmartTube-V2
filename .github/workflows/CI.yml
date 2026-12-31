@@ -1,8 +1,8 @@
-name: Build Debug APK
+name: Build SmartTube V2 APK
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "master", "smarttube-v2/branding-foundation" ]
   workflow_dispatch:
 
 jobs:
