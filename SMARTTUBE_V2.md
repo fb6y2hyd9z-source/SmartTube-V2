@@ -11,3 +11,5 @@ This fork is branded as **SmartTube V2** and is intended to be installable along
 The upstream SmartTube project remains the basis of this fork. See the upstream license and attribution files for the original project terms.
 
 Build workflow trigger refreshed on 2026-12-31.
+
+Actions enabled; trigger build check 2026-12-31.
